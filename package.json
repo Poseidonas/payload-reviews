@@ -14,7 +14,7 @@
   "bugs": "https://github.com/Poseidonas/payload-reviews/issues",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Poseidonas/payload-reviews"
+    "url": "git+https://github.com/Poseidonas/payload-reviews.git"
   },
   "license": "MIT",
   "author": "George Vasiliades (https://github.com/Poseidonas)",
