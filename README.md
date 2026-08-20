@@ -1,6 +1,6 @@
 # payload-reviews
 
-[![npm](https://img.shields.io/npm/v/payload-reviews?style=flat-square&color=0F766E)](https://www.npmjs.com/package/payload-reviews) ![node](https://img.shields.io/badge/node-%3E%3D20-339933?style=flat-square) ![license](https://img.shields.io/badge/license-MIT-6C757D?style=flat-square)
+[![npm](https://img.shields.io/npm/v/payload-reviews?style=flat-square&color=0F766E)](https://www.npmjs.com/package/payload-reviews) ![node](https://img.shields.io/badge/node-%3E%3D20-339933?style=flat-square) ![license](https://img.shields.io/badge/license-MIT-6C757D?style=flat-square) ![payload](https://img.shields.io/badge/Payload-3.88+-0a0c0b?style=flat-square)
 
 Adds product reviews to a Payload shop, with a verified purchase flag computed from the orders that were actually paid for, moderation before anything is public, and an aggregate rating that is counted from the rows every time rather than adjusted by a delta.
 
@@ -10,6 +10,8 @@ Adds product reviews to a Payload shop, with a verified purchase flag computed f
 - No runtime dependencies, no admin components, so it survives minor releases
 
 ## Install
+
+Requires **Payload 3.88 or newer** and **`@payloadcms/plugin-ecommerce` 3.88 or newer**. Verified against Payload 3.88.0 with the official plugin installed.
 
 ```bash
 pnpm add payload-reviews

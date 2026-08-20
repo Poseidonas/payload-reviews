@@ -1,6 +1,6 @@
 {
   "name": "payload-reviews",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Product reviews for Payload ecommerce, with a verified purchase flag computed from real orders, moderation, and an aggregate rating that never drifts.",
   "keywords": [
     "payload",
@@ -54,7 +54,8 @@
     "vitest": "4.0.18"
   },
   "peerDependencies": {
-    "payload": ">=3.50 <4"
+    "@payloadcms/plugin-ecommerce": ">=3.88 <4",
+    "payload": ">=3.88 <4"
   },
   "engines": {
     "node": ">=20"
