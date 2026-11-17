@@ -1,6 +1,6 @@
 {
   "name": "payload-reviews",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Product reviews for Payload ecommerce, with a verified purchase flag computed from real orders, moderation, and an aggregate rating that never drifts.",
   "keywords": [
     "payload",
